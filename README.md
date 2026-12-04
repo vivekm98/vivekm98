@@ -1,149 +1,113 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=1A6B6B&height=200&section=header&text=Hi%20There!%20I'm%20Vivek%20👋&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20|%20Python%20|%20FastAPI%20|%20Django%20|%20React%20|%20Next.js&descAlignY=58&descSize=18&descColor=d0f0ed" width="100%"/>
-
-</div>
-
----
-
-## 🧑‍💻 About Me
-
-- 💼 Software Developer @ **Zeldapro Consultancy Pvt. Ltd.**, Mumbai (8 months of experience)
-- 🚀 Built features that improved sprint delivery cycles by **30%**
-- 🔐 Designed and integrated **25+ secure REST APIs** with JWT auth and role-based access control
-- 💳 Integrated **Razorpay** and built **subscription management** with plan-based access
-- 🤖 Built **Carevie**, an AI health platform with OpenAI Vision OCR and real-time emergency alerts
-- 🎓 B.Sc. Information Technology Graduate (2025), **9.2 CGPA**
-- 🌱 Currently exploring **LLM apps** and **Vector Search**
-- 📫 Reach me at **vivek13054@gmail.com**
-
----
-
-## 🔗 Connect With Me
-
-<p align="left">
-  <a href="https://linkedin.com/in/vivek-more-98m" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="mailto:vivek13054@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  &nbsp;
-  <a href="https://carevie.in/landing-page" target="_blank">
-    <img src="https://img.shields.io/badge/Live%20Project-Carevie-1A6B6B?style=for-the-badge" alt="Carevie"/>
-  </a>
-</p>
-
----
-
-## 🛠️ Tech Stack
-
-#### 💻 Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-#### ⚙️ Backend & APIs
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![DRF](https://img.shields.io/badge/Django_REST-ff1709?style=for-the-badge&logo=django&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-
-#### 🎨 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-#### 🤖 AI & Integrations
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white)
-![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white)
-
-#### 🗄️ Databases & Storage
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Cloudflare R2](https://img.shields.io/badge/Cloudflare_R2-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![AWS S3](https://img.shields.io/badge/AWS_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
-
-#### 🧰 Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-### 🏥 [Carevie](https://carevie.in/landing-page): AI-Powered Family Health & Emergency Platform
-> Multi-tenant healthcare platform for family health records, caregiver circles and emergency triage
-
-- Async **AI Vision OCR pipeline** (FastAPI + OpenAI) that turns diagnostic reports into validated, structured clinical JSON
-- Data privacy with **PostgreSQL Row-Level Security** (Supabase) and encrypted Cloudflare R2 storage
-- **Redis + ARQ** notification engine for medication reminders and 3-hour overdue caregiver alerts
-- One-tap **SOS alerts** with live GPS via Twilio SMS, plus scannable medical QR cards
-
-**Stack:** `Next.js` `React` `TypeScript` `FastAPI` `Supabase` `Redis` `Cloudflare R2` `OpenAI API` `Twilio`
-
----
-
-### 🛒 [Grocery Delivery Platform](https://github.com/vivekm98/grocery_delivary_plathform_)
-> Full-stack grocery ordering system
-
-- REST APIs for products, categories, cart, checkout and live order tracking using **Django REST Framework**
-- JWT authentication with role-based access for customers and admins
-- Relational database models for products, inventory & order workflows
-- Responsive React frontend with Axios integration
-
-**Stack:** `Django` `DRF` `React` `PostgreSQL` `JWT`
-
----
-
-### 📈 [Stock Prediction Portal](https://github.com/vivekm98/stock-prediction-portal)
-> ML-powered stock price forecasting tool
-
-- Live and historical stock data via **yfinance API**
-- Price trend forecasting using regression models (Scikit-Learn)
-- Interactive charts and dashboards in React
-- REST API exposing ML predictions via Django DRF
-
-**Stack:** `Python` `FastAPI` `Django` `DRF` `React` `Scikit-Learn`
-
----
-
-## 📊 GitHub Stats
+<h1 align="center">Hi, I'm Vivek More 👋</h1>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vivekm98&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivekm98&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=3B82F6&center=true&vCenter=true&width=640&lines=Python+Backend+Developer;I+build+secure+REST+APIs;FastAPI+%7C+Django+%7C+PostgreSQL+%7C+Redis;AI-powered+products%2C+shipped+end+to+end" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vivekm98&theme=tokyonight&hide_border=true" height="165"/>
+  <a href="https://www.linkedin.com/in/vivek-more-98m"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:vivek13054@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://carevie.in"><img src="https://img.shields.io/badge/Live-carevie.in-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Carevie"/></a>
 </p>
 
 ---
 
-## 🏆 Certifications
+## 🧑‍💻 About me
 
-| Certificate | Issuer | Year |
-|---|---|---|
-| Full Stack Python Development | Quastech, Thane | 2025 |
-| Full Stack ML \| Django REST Framework, React | Udemy | 2025 |
+```python
+class Vivek:
+    role      = "Python Backend Developer"
+    location  = "Thane, Maharashtra, India"
+    education = "B.Sc. IT (2025), CGPA 9.2 / 10"
+    works_at  = "Probox (Zeldapro Consultancy Pvt Ltd.)"
+
+    focus = [
+        "REST APIs with FastAPI & Django REST Framework",
+        "PostgreSQL, Supabase Row-Level Security, Redis caching",
+        "AI integrations (OpenAI Vision, Google Gemini)",
+        "Authentication, API security & payments (Razorpay)",
+    ]
+
+    def currently(self):
+        return "Building Carevie and sharpening my backend skills"
+
+    def open_to(self):
+        return ["Python Developer", "Backend Developer"]
+```
 
 ---
 
-<div align="center">
+## 🚀 Featured projects
 
-![Profile Views](https://komarev.com/ghpvc/?username=vivekm98&color=1A6B6B&style=for-the-badge&label=Profile+Views)
+| Project | What it does | Stack |
+| :-- | :-- | :-- |
+| 🏥 **[Carevie](https://carevie.in)** | AI-powered family health and emergency platform. Async OCR pipeline turns diagnostic reports into structured clinical JSON, with caregiver alerts, medical QR cards and one-tap SOS. | `Next.js` `FastAPI` `Supabase` `Redis` `OpenAI` `Twilio` |
+| 🛒 **[Grocify](https://grocify-iota-coral.vercel.app)** | AI-assisted grocery delivery platform. A Gemini assistant turns recipes and plain-language requests into cart actions, plus checkout, order tracking and subscriptions. | `React` `Django REST` `Supabase` `Redis` `Gemini` |
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=1A6B6B&height=120&section=footer" width="100%"/>
+---
 
-</div>
+## 🛠️ Tech stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+**Backend**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/DRF-A30000?style=flat-square&logo=django&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+
+**Databases and Storage**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare%20R2-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+
+**AI, Integrations and Tools**
+
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white)
+![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+
+---
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=vivekm98&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivekm98&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=vivekm98&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+---
+
+## 🤝 Let's connect
+
+I'm open to **Python Developer** and **Backend Developer** roles. If you have an interesting problem, an opportunity, or just want to talk APIs and AI, I'd love to hear from you.
+
+📧 [vivek13054@gmail.com](mailto:vivek13054@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/vivek-more-98m)
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=90&section=footer" alt="footer" />
+</p>
